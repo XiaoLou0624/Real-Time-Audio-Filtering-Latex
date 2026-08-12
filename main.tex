@@ -1,0 +1,66 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+% Common packages
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\graphicspath{{assets/}}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% References: export the Zotero collection to references.bib (BibLaTeX format).
+% Better BibTeX for Zotero can keep this file updated automatically.
+\usepackage[
+  backend=biber,
+  style=ieee,
+  sorting=none
+]{biblatex}
+\addbibresource{references.bib}
+
+% Paragraph formatting: no first-line indent, with a small gap between paragraphs
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em plus 0.1em minus 0.1em}
+\setlist{itemsep=0pt,parsep=0pt}
+
+% Display paragraph headings on their own line instead of as run-in headings
+\titleformat{\paragraph}[block]
+  {\normalfont\normalsize\bfseries}{\theparagraph}{1em}{}
+\titlespacing*{\paragraph}{0pt}{1.5ex plus 0.2ex minus 0.2ex}{0.5em}
+
+\numberwithin{figure}{section}
+
+% Document information
+\title{%
+  {\Huge Real-Time Audio Filtering System}\\[0.4em]
+  {\Large Hardware Investigation Report}\\[0.8em]
+  {\small Replacing PC + REAPER + ReaVerb with a Dedicated Dev Board / DSP / FPGA}%
+}
+\author{Xiao Lou}
+
+\begin{document}
+
+\pagenumbering{gobble}
+\maketitle
+\clearpage
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+
+% Main content starts here (each major section starts on a new page)
+\let\oldsection\section
+\renewcommand{\section}{\clearpage\oldsection}
+
+\input{background}
+\input{candidate}
+\input{comparison}
+\input{feasibility}
+\input{conclusion}
+
+% Keep the heading visible even before the first Zotero item is cited.
+\section{References}
+\printbibliography[heading=none]
+
+\end{document}

@@ -1,0 +1,120 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{OpenMHAHardware}{misc}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{https://www.openmha.org/hardware/}
+      \field{title}{{{OpenMHA}} - {{Hardware}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\DY56EK2U\hardware.html
+      \endverb
+    \endentry
+    \entry{jamesBuildingHearingAids}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=c8b3351fad72b45066b81a396f9823c4}{%
+           family={James},
+           familyi={J\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{fullhash}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{fullhashraw}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{bibnamehash}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{authorbibnamehash}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{authornamehash}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{authorfullhash}{c8b3351fad72b45066b81a396f9823c4}
+      \strng{authorfullhashraw}{c8b3351fad72b45066b81a396f9823c4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Open source platform for improving hearing aids uses a BeagleBone Black for its next iteration.}
+      \field{howpublished}{https://opensource.com/article/18/7/open-hearing-aid-platform}
+      \field{langid}{english}
+      \field{title}{Building Hearing Aids with a {{Linux-based}} Open Hardware Board |{} {{Opensource}}.Com}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\LGZ52IUQ\open-hearing-aid-platform.html
+      \endverb
+    \endentry
+    \entry{BelaCape}{misc}{}{}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Bela is the platform for crafting beautiful interaction with sensors and sounds. The Bela Cape is an add-on for the BeagleBone Black. Once assembled, connect it to a computer and start programming in Bela's browser-based IDE, starting from scratch or one of the dozens of pre-loaded examples.}
+      \field{howpublished}{https://eu.shop.bela.io/products/bela-cape}
+      \field{journaltitle}{eu.shop.bela.io}
+      \field{title}{Bela {{Cape}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\6YELLUTX\bela-cape.html
+      \endverb
+    \endentry
+    \entry{brownXenomaienabledBeagleBoneAudio2016}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=596f4520439e93aa4318f78710b4caea}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{596f4520439e93aa4318f78710b4caea}
+      \strng{fullhash}{596f4520439e93aa4318f78710b4caea}
+      \strng{fullhashraw}{596f4520439e93aa4318f78710b4caea}
+      \strng{bibnamehash}{596f4520439e93aa4318f78710b4caea}
+      \strng{authorbibnamehash}{596f4520439e93aa4318f78710b4caea}
+      \strng{authornamehash}{596f4520439e93aa4318f78710b4caea}
+      \strng{authorfullhash}{596f4520439e93aa4318f78710b4caea}
+      \strng{authorfullhashraw}{596f4520439e93aa4318f78710b4caea}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A Kickstarter funded ``Bela'' cape for the BeagleBone Black uses Xenomai Linux real-time extensions to provide analog and digital audio I/O with 1ms latency.}
+      \field{journaltitle}{LinuxGizmos.com}
+      \field{month}{3}
+      \field{title}{Xenomai-Enabled {{BeagleBone}} Audio Cape Offers 1ms Latency}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\7L2PIMYN\bb-black-audio-cape-promises-1ms-latency.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,30 @@
+\section{Candidate Hardware Platforms}
+
+\subsection{BeagleBone Black}
+
+\paragraph{OpenMHA}
+
+OpenMHA is an open-source real-time audio processing framework for hearing-aid and hearing research, which can run on a BeagleBone Black. It is typically paired with the Cape4all multichannel audio interface cape developed by Leibniz University Hannover, together with the Mahalia Linux distribution and ALSA drivers optimized for low latency \cite{OpenMHAHardware}. 
+
+According to James \cite{jamesBuildingHearingAids}, the Cape4all/openMHA setup achieves a measured microphone-to-earpiece round-trip latency of about 3.6 ms at a 48 kHz sample rate with a period size of 16 samples, including the full hearing-enhancement algorithm. It is helped by the cape's direct I2S connection to the BeagleBone Black and a real-time-tuned Linux system (Mahalia). Note that Cape4all is research-hardware, not a commercial product, so availability is a problem.
+
+\paragraph{Bela}
+
+Within the same hardware ecosystem there is another available option: Bela is another BeagleBone Black audio cape running a Xenomai real-time environment, shown in Figure \ref{fig:belacape}. It is commercially maintained and available directly from its official store \cite{BelaCape}, the full board is 105 EUR. Public information indicates Bela typically achieves audio round-trip latency of about 1 ms, and with deep optimization using onboard analog I/O, some configurations reach roughly the 100-microsecond range \cite{brownXenomaienabledBeagleBoneAudio2016}. Compared to the Cape4all + OpenMHA research-hardware route, Bela is more practical for individual projects because it is easy to buy and well documented.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.33\textwidth]{belacape.jpg}
+  \caption{Bela Cape}
+  \label{fig:belacape}
+\end{figure}
+
+\paragraph{Filter length}
+
+(OpenMHA has a built-in FFT-based overlap-add convolution engine with no practical limit on filter length; Bela exposes a Xenomai real-time audio callback directly, allowing a direct time-domain convolution implementation similar to the Daisy Seed.) 
+
+Both handle the computational load of a 256-tap FIR with ease and can support filters far longer than 256 taps.
+
+
+
+
