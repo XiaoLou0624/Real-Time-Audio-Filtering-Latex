@@ -8,6 +8,8 @@ OpenMHA is an open-source real-time audio processing framework for hearing-aid a
 
 According to James \cite{jamesBuildingHearingAids}, the Cape4all/openMHA setup achieves a measured microphone-to-earpiece round-trip latency of about 3.6 ms at a 48 kHz sample rate with a period size of 16 samples, including the full hearing-enhancement algorithm. It is helped by the cape's direct I2S connection to the BeagleBone Black and a real-time-tuned Linux system (Mahalia). Note that Cape4all is research-hardware, not a commercial product, so availability is a problem.
 
+OpenMHA has a built-in FFT-based convolution engine that handles long filters efficiently \cite{OpenMHA-FFT-conv-engine}. It provides a rich plugin-based configuration file system, so implementing a 256-tap FIR filter does not require writing too much code, but it does require building hardware like Cape4all. 
+
 \paragraph{Bela}
 
 Within the same hardware ecosystem there is another available option: Bela is another BeagleBone Black audio cape running a Xenomai real-time environment, shown in Figure \ref{fig:belacape}. It is commercially maintained and available directly from its official store \cite{BelaCape}, the full board is 105 EUR. Public information indicates Bela typically achieves audio round-trip latency of about 1 ms, and with deep optimization using onboard analog I/O, some configurations reach roughly the 100-microsecond range \cite{brownXenomaienabledBeagleBoneAudio2016}. Compared to the Cape4all + OpenMHA research-hardware route, Bela is more practical for individual projects because it is easy to buy and well documented.
@@ -19,12 +21,24 @@ Within the same hardware ecosystem there is another available option: Bela is an
   \label{fig:belacape}
 \end{figure}
 
-\paragraph{Filter length}
-
-(OpenMHA has a built-in FFT-based overlap-add convolution engine with no practical limit on filter length; Bela exposes a Xenomai real-time audio callback directly, allowing a direct time-domain convolution implementation similar to the Daisy Seed.) 
-
-Both handle the computational load of a 256-tap FIR with ease and can support filters far longer than 256 taps.
+Bela has no built-in convolution engine, so filtering has to be hand-coded. But Bela is a standard commercial product with official documentation, development environments, and community examples, making it easier to get started than Cape4all.
 
 
+\subsection{Audio DSP Development Boards}
 
+\paragraph{Daisy Seed 3}
+
+The Daisy Seed 3 is a development board aimed at DIY music/audio applications, built around an ARM Cortex-M7, with 65MB of RAM and 192kHz/32-bit stereo audio hardware \cite{Seed3}. The official C++ firmware libraries libDaisy/DaisySP already include FIR and IIR (biquad) filter classes \cite{ClassIndexDaisy}.
+
+The platform's audio block size can be configured up to 256 samples. The smaller the block, the lower the software processing latency, but at the cost of higher CPU overhead due to more frequent actions.
+
+A post on Daisy's official community showed a  measurement: at the block size of 1, the measured input-to-output latency is about 0.83 ms. The latency consists of one sample period of block delay (20.83 µs), the AK4556 codec's ADC filter group delay (about 375 µs), DAC filter group delay (about 437.5 µs), in total approximately 833 µs. \cite{ChangingAudioBuffer2020}
+
+Follow-up replies that for block sizes 48 and 128, the theoretical delays are about 2.8 ms and 6.1 ms, showing that block size is the main tunable parameter for this platform's overhead. Adding the 0.83 ms platform overhead at block size = 1 to the 2.66 ms inherent group delay of the 256-tap linear-phase FIR gives an estimated total round-trip latency on the order of 3.5 ms. 
+
+The implementation complexity is relatively low for Daisy Seed 3. It uses a standard C++ audio-callback development model (similar to Arduino but lower-level), with an active community and many reference projects.
+
+\paragraph{SHARC Audio Module}
+
+Evaluation board ADSP-SC598 is also suitable for this kind of filtering task. However, this investigation could not find an official measured round-trip latency figure for a simple FIR/IIR pass-through scenario, and the board's price is at roughly 385 EUR. Given that Daisy Seed is potentially suitable for this task, SHARC is treated here as a lower-priority option.
 

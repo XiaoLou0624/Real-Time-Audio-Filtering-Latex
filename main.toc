@@ -3,5 +3,7 @@
 \contentsline {subsection}{\numberline {2.1}BeagleBone Black}{2}{subsection.2.1}%
 \contentsline {paragraph}{OpenMHA}{2}{paragraph*.1}%
 \contentsline {paragraph}{Bela}{2}{paragraph*.2}%
-\contentsline {paragraph}{Filter length}{2}{paragraph*.3}%
-\contentsline {section}{\numberline {3}References}{3}{section.3}%
+\contentsline {subsection}{\numberline {2.2}Audio DSP Development Boards}{2}{subsection.2.2}%
+\contentsline {paragraph}{Daisy Seed 3}{2}{paragraph*.3}%
+\contentsline {paragraph}{SHARC Audio Module}{3}{paragraph*.4}%
+\contentsline {section}{\numberline {3}References}{4}{section.3}%

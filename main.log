@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.6)  12 AUG 2026 12:27
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.6)  12 AUG 2026 16:28
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -702,29 +702,49 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ]
 File: assets/belacape.jpg Graphic file (type bmp)
 <assets/belacape.jpg>
-) (comparison.tex) (feasibility.tex)
-(conclusion.tex) [2
+ [2
 
-] [3
+]) (comparison.tex) (feasibility.tex) (conclusion.tex) [3]
+Overfull \hbox (59.31084pt too wide) in paragraph at lines 64--64
+\TU/lmr/m/it/10.95 Reference\TU/lmr/m/n/10.95 , https://doxygendev.openmha.org/
+classMHAFilter_1_1partitioned__convolution__t.html.
+ []
+
+
+Overfull \hbox (61.4498pt too wide) in paragraph at lines 64--64
+[]\TU/lmr/m/it/10.95 Changing audio buffer/blocksize of the Daisy Seed - Softwa
+re\TU/lmr/m/n/10.95 , https://community.daisy.audio/t/changing-
+ []
+
+[4
 
 ] (main.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: BE165528D2E80F59D3F6361982AFCD5A;614.
+(rerunfilecheck)             Checksum: 3A4740222C30150BA3763676EB613DDB;820.
+
+Package biblatex Warning: Please (re)run Biber on the file:
+(biblatex)                main
+(biblatex)                and rerun LaTeX afterwards.
+
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 17892 strings out of 402629
- 306715 string characters out of 5439128
- 1173009 words of memory out of 5000000
- 46773 multiletter control sequences out of 15000+600000
+ 17904 strings out of 402629
+ 307333 string characters out of 5439128
+ 1175507 words of memory out of 5000000
+ 46785 multiletter control sequences out of 15000+600000
  632825 words of font info for 71 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 71i,5n,79p,881b,4784s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 71i,6n,79p,881b,4782s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (5 pages).
+Output written on main.pdf (6 pages).

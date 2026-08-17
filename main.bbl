@@ -114,6 +114,68 @@
       \verb C:\Users\louxi\Zotero\storage\7L2PIMYN\bb-black-audio-cape-promises-1ms-latency.html
       \endverb
     \endentry
+    \entry{OpenMHA-FFT-conv-engine}{misc}{}{}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{https://doxygendev.openmha.org/classMHAFilter\_1\_1partitioned\_\_convolution\_\_t.html}
+      \field{title}{The {{Open Master Hearing Aid}} ({{openMHA}}): {{MHAFilter}}::Partitioned\_convolution\_t {{Class Reference}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\BU3IDGDE\classMHAFilter_1_1partitioned__convolution__t.html
+      \endverb
+    \endentry
+    \entry{Seed3}{misc}{}{}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Seed3 is the next generation of Daisy hardware. It features a new audio codec boosting audio fidelity to 32-bit, 192kHz, for a crystal clear audio experience. The Seed3 also carries an onboard USB-C port for data transfer and powering. All this while maintaining pin-to-pin compatibility with the original Seed pinout an}
+      \field{howpublished}{https://daisy.audio/products/seed3}
+      \field{journaltitle}{Daisy}
+      \field{langid}{english}
+      \field{title}{Daisy {{Seed3}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\GIUMEL8N\seed3.html
+      \endverb
+    \endentry
+    \entry{ClassIndexDaisy}{misc}{}{}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{https://docs.daisy.audio/DaisySP/classes/}
+      \field{title}{Class {{Index}} - {{Daisy}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\YS4QJ2AE\classes.html
+      \endverb
+    \endentry
+    \entry{ChangingAudioBuffer2020}{misc}{}{}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Hi, I tried to change the audio buffer by using the function SetAudioBlockSize() before the StartAudio function. As described in the libdaisy reference: I setted up a simple program to test it by setting the audio blocksize to 48000. After uploading I expected it to create a latency of 1 second. But when sending audio through it, the audio was still instantanious. Why isn't it delayed by 1 second? Or is my expectation wrong? Here is my program: ` \#include ``daisysp.h'' \#include ``daisy\_se...}
+      \field{chapter}{Software}
+      \field{howpublished}{https://community.daisy.audio/t/changing-audio-buffer-blocksize-of-the-daisy-seed/283}
+      \field{journaltitle}{Daisy Community}
+      \field{langid}{english}
+      \field{month}{7}
+      \field{title}{Changing Audio Buffer/Blocksize of the {{Daisy Seed}} - {{Software}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+    \endentry
   \enddatalist
 \endrefsection
 \endinput
