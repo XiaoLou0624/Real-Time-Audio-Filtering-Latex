@@ -44,3 +44,16 @@ Evaluation board ADSP-SC598 is also suitable for this kind of filtering task. Ho
 
 \subsection{FPGA}
 
+Entry-level FPGA boards on the Xilinx (AMD) Artix-7 family, such as the Digilent Nexys A7-100T (about 329 USD), paired with a Pmod I2S2 audio codec module (Cirrus Logic CS5343 ADC + CS4344 DAC, about 40 USD) represent one of the more mature FPGA audio FIR/IIR filtering paths found in public sources. I have found three projects that relate to this setup. 
+\begin{enumerate}
+  \item Digilent publishes an official Artix-7 + Pmod I2S2 demo for the Arty A7-100T. It performs no filtering, but it is exactly the I2S receive-process-transmit structure this application needs \cite{DigilentArtyA7100PmodI2S22026}. 
+  \item Another project adds real-time FIR filtering on top of the same Pmod I2S2, on a Basys 3 board (Artix-7 XC7A35T). It publishes neither tap counts nor latency figures \cite{syedSinandredemptionFir_basys32026}. 
+  \item The third project demonstrates biquad IIR filtering with the Pmod I2S2, but on a Lattice iCE40 (TinyFPGA-BX), so its VHDL would have to be ported to the Xilinx toolchain \cite{YetAnotherElectronicsChannelFPGAAudioIIR2026}. 
+\end{enumerate}
+None of the three publishes a measured round-trip latency.
+
+Reference cost: Arty A7-100T about 314 USD, Nexys A7-100T about 349 USD, Pmod I2S2 about 40 USD.
+
+As long as the 256-tap linear-phase FIR is still in use, its 2.66 ms inherent group delay cannot be eliminated by switching to FPGA. The FPGA itself can be made fully parallel and fully pipelined, with processing latency of only a few clock cycles (microsecond range). The CS5343 ADC specifies a total group delay of 12/Fs, and the CS4344 DAC a group delay of 10/Fs, giving in total of 22/Fs for the converters, and that is about 0.46 ms at Fs = 48 kHz or 0.23 ms at Fs = 96 kHz \cite{pmod-i2s2-rm}. The resulting total round-trip delay is estimated around 2.66 + 0.46 = 3.12 ms at 48 kHz, and 2.9 ms at 96 kHz. This remains the lowest floor among the candidates, and should be confirmed on real hardware before selection. 
+
+The implementation complexity of FPGA is the however the highest among the candidates. It requires designing fixed-point multiply-accumulate pipelines, I2S/I2C timing, and codec configuration at the hardware description language level, plus timing closure. This is a hard task for one with no prior FPGA experience. 

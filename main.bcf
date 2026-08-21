@@ -2382,6 +2382,10 @@
     <bcf:citekey order="6" intorder="1">Seed3</bcf:citekey>
     <bcf:citekey order="7" intorder="1">ClassIndexDaisy</bcf:citekey>
     <bcf:citekey order="8" intorder="1">ChangingAudioBuffer2020</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">DigilentArtyA7100PmodI2S22026</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">syedSinandredemptionFir_basys32026</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">YetAnotherElectronicsChannelFPGAAudioIIR2026</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">pmod-i2s2-rm</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

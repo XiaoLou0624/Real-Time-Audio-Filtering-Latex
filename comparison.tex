@@ -1,0 +1,26 @@
+\section{Comparison of Candidate Solutions}
+
+Table \ref{tab:comparison} summarizes the key metrics for the current baseline and the four candidate hardware solutions. 
+
+\begin{table}[htbp]
+    \centering
+    \caption{Comparison of Candidate Solutions}
+    \label{tab:comparison}
+    \begin{tabularx}{\textwidth}{l l l l X}
+        \hline
+        Platform & Latency & Complexity & Cost & Filter length \\
+        \hline
+        Current baseline & 6.4 ms & Low & Already owned & 256-tap FIR; IIR would need to be implemented as a REAPER plugin, ample PC compute headroom \\
+        \hline
+        OpenMHA/Bela & 3.4-3.7 ms & Medium & Already owned & 256-tap FIR; IIR would need to be implemented as a REAPER plugin, ample PC compute headroom \\
+        \hline
+        Daisy Seed & 3.5 ms & Low & Already owned & 256-tap FIR; IIR would need to be implemented as a REAPER plugin, ample PC compute headroom \\
+        \hline
+        ADI SHARC & - & Medium-high & Already owned & 256-tap FIR; IIR would need to be implemented as a REAPER plugin, ample PC compute headroom \\
+        \hline
+        FPGA & 3.1 ms & High & 355-390 USD & 256-tap FIR; IIR would need to be implemented as a REAPER plugin, ample PC compute headroom \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+

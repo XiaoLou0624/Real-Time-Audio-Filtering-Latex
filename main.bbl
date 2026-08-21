@@ -65,9 +65,23 @@
       \verb C:\Users\louxi\Zotero\storage\LGZ52IUQ\open-hearing-aid-platform.html
       \endverb
     \endentry
-    \entry{BelaCape}{misc}{}{}
+    \entry{OpenMHA-FFT-conv-engine}{misc}{}{}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{https://doxygendev.openmha.org/classMHAFilter\_1\_1partitioned\_\_convolution\_\_t.html}
+      \field{title}{The {{Open Master Hearing Aid}} ({{openMHA}}): {{MHAFilter}}::Partitioned\_convolution\_t {{Class Reference}}}
+      \field{urlday}{12}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\louxi\Zotero\storage\BU3IDGDE\classMHAFilter_1_1partitioned__convolution__t.html
+      \endverb
+    \endentry
+    \entry{BelaCape}{misc}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labeltitlesource}{title}
       \field{abstract}{Bela is the platform for crafting beautiful interaction with sensors and sounds. The Bela Cape is an add-on for the BeagleBone Black. Once assembled, connect it to a computer and start programming in Bela's browser-based IDE, starting from scratch or one of the dozens of pre-loaded examples.}
       \field{howpublished}{https://eu.shop.bela.io/products/bela-cape}
@@ -97,8 +111,8 @@
       \strng{authornamehash}{596f4520439e93aa4318f78710b4caea}
       \strng{authorfullhash}{596f4520439e93aa4318f78710b4caea}
       \strng{authorfullhashraw}{596f4520439e93aa4318f78710b4caea}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{A Kickstarter funded ``Bela'' cape for the BeagleBone Black uses Xenomai Linux real-time extensions to provide analog and digital audio I/O with 1ms latency.}
@@ -112,20 +126,6 @@
       \field{urldateera}{ce}
       \verb{file}
       \verb C:\Users\louxi\Zotero\storage\7L2PIMYN\bb-black-audio-cape-promises-1ms-latency.html
-      \endverb
-    \endentry
-    \entry{OpenMHA-FFT-conv-engine}{misc}{}{}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{https://doxygendev.openmha.org/classMHAFilter\_1\_1partitioned\_\_convolution\_\_t.html}
-      \field{title}{The {{Open Master Hearing Aid}} ({{openMHA}}): {{MHAFilter}}::Partitioned\_convolution\_t {{Class Reference}}}
-      \field{urlday}{12}
-      \field{urlmonth}{8}
-      \field{urlyear}{2026}
-      \field{urldateera}{ce}
-      \verb{file}
-      \verb C:\Users\louxi\Zotero\storage\BU3IDGDE\classMHAFilter_1_1partitioned__convolution__t.html
       \endverb
     \endentry
     \entry{Seed3}{misc}{}{}
@@ -175,6 +175,70 @@
       \field{urlyear}{2026}
       \field{year}{2020}
       \field{urldateera}{ce}
+    \endentry
+    \entry{DigilentArtyA7100PmodI2S22026}{misc}{}{}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Digilent}
+      \field{month}{8}
+      \field{title}{Digilent/{{Arty-A7-100-Pmod-I2S2}}}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+    \endentry
+    \entry{syedSinandredemptionFir_basys32026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=96b58ffb5b53217f317e1581f76b31cd}{%
+           family={Syed},
+           familyi={S\bibinitperiod},
+           given={Fahad},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{fullhash}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{fullhashraw}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{bibnamehash}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{authorbibnamehash}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{authornamehash}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{authorfullhash}{96b58ffb5b53217f317e1581f76b31cd}
+      \strng{authorfullhashraw}{96b58ffb5b53217f317e1581f76b31cd}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Real-time Audio Processing through FIR filters on Basys-3 FPGA and Pmod I2S2}
+      \field{month}{7}
+      \field{title}{Sinandredemption/Fir\_basys3}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+    \endentry
+    \entry{YetAnotherElectronicsChannelFPGAAudioIIR2026}{misc}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{month}{8}
+      \field{title}{{{YetAnotherElectronicsChannel}}/{{FPGA-Audio-IIR}}}
+      \field{urlday}{21}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+    \endentry
+    \entry{pmod-i2s2-rm}{misc}{}{}
+      \list{publisher}{1}{%
+        {Digilent}%
+      }
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Pmod~{{I2S2~Reference~Manual}}}
+      \field{type}{Manual}
     \endentry
   \enddatalist
 \endrefsection
