@@ -6,4 +6,5 @@
 \contentsline {subsection}{\numberline {2.2}Audio DSP Development Boards}{2}{subsection.2.2}%
 \contentsline {paragraph}{Daisy Seed 3}{2}{paragraph*.3}%
 \contentsline {paragraph}{SHARC Audio Module}{3}{paragraph*.4}%
+\contentsline {subsection}{\numberline {2.3}FPGA}{3}{subsection.2.3}%
 \contentsline {section}{\numberline {3}References}{4}{section.3}%

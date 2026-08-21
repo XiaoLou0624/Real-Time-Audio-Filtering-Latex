@@ -1,10 +1,10 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.6)  12 AUG 2026 16:28
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.6)  21 AUG 2026 10:02
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**c:/Users/louxi/Overleaf/Real-Time-Audio-Filtering/main.tex
-(c:/Users/louxi/Overleaf/Real-Time-Audio-Filtering/main.tex
+**c:/Users/louxi/Github/Real-Time-Audio-Filtering-Latex/main.tex
+(c:/Users/louxi/Github/Real-Time-Audio-Filtering-Latex/main.tex
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
 (C:\Users\louxi\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -727,8 +727,14 @@ L3 programming layer <2026-06-18>
 
 LaTeX Warning: There were undefined references.
 
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 3A4740222C30150BA3763676EB613DDB;820.
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: 50F6C89DAAB15FDA8E26F9177BCBBD77;905
+(rerunfilecheck)             After:  3A17DD7679CB87C3EE2DD0E99A14832B;897.
 
 Package biblatex Warning: Please (re)run Biber on the file:
 (biblatex)                main
@@ -740,11 +746,11 @@ Package logreq Info: Writing requests to 'main.run.xml'.
  ) 
 Here is how much of TeX's memory you used:
  17904 strings out of 402629
- 307333 string characters out of 5439128
- 1175507 words of memory out of 5000000
+ 307345 string characters out of 5439128
+ 1175604 words of memory out of 5000000
  46785 multiletter control sequences out of 15000+600000
  632825 words of font info for 71 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 71i,6n,79p,881b,4782s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 71i,6n,79p,885b,4782s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on main.pdf (6 pages).
