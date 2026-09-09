@@ -12,7 +12,7 @@ OpenMHA has a built-in FFT-based convolution engine that handles long filters ef
 
 \paragraph{Bela}
 
-Within the same hardware ecosystem there is another available option: Bela is another BeagleBone Black audio cape running a Xenomai real-time environment, shown in Figure \ref{fig:belacape}. It is commercially maintained and available directly from its official store \cite{BelaCape}, the full board is 105 EUR. Public information indicates Bela typically achieves audio round-trip latency of about 1 ms, and with deep optimization using onboard analog I/O, some configurations reach roughly the 100-microsecond range \cite{brownXenomaienabledBeagleBoneAudio2016}. Compared to the Cape4all + OpenMHA research-hardware route, Bela is more practical for individual projects because it is easy to buy and well documented.
+Within the same hardware ecosystem there is another available option: Bela is another BeagleBone Black audio cape running a Xenomai real-time environment, shown in Figure \ref{fig:belacape}. It is commercially maintained and available directly from its official store \cite{BelaCape}, the full board is 119 EUR. Public information indicates Bela typically achieves audio round-trip latency of about 1 ms, and with deep optimization using onboard analog I/O, some configurations reach roughly the 100-microsecond range \cite{brownXenomaienabledBeagleBoneAudio2016}. Compared to the Cape4all + OpenMHA research-hardware route, Bela is more practical for individual projects because it is easy to buy and well documented.
 
 \begin{figure}[htbp]
   \centering
@@ -28,7 +28,14 @@ Bela has no built-in convolution engine, so filtering has to be hand-coded. But 
 
 \paragraph{Daisy Seed 3}
 
-The Daisy Seed 3 is a development board aimed at DIY music/audio applications, built around an ARM Cortex-M7, with 65MB of RAM and 192kHz/32-bit stereo audio hardware \cite{Seed3}. The official C++ firmware libraries libDaisy/DaisySP already include FIR and IIR (biquad) filter classes \cite{ClassIndexDaisy}.
+The Daisy Seed 3 shown in Figure \ref{fig:daisyseed3} is a development board aimed at DIY music/audio applications, built around an ARM Cortex-M7, with 65MB of RAM and 192kHz/32-bit stereo audio hardware \cite{Seed3}. The official C++ firmware libraries libDaisy/DaisySP already include FIR and IIR (biquad) filter classes \cite{ClassIndexDaisy}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.33\textwidth]{daisyseed3.png}
+  \caption{Daisy Seed 3}
+  \label{fig:daisyseed3}
+\end{figure}
 
 The platform's audio block size can be configured up to 256 samples. The smaller the block, the lower the software processing latency, but at the cost of higher CPU overhead due to more frequent actions.
 
